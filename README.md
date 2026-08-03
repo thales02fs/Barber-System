@@ -1,5 +1,5 @@
 ````markdown
-# 💈 Barber System
+# 💈 Barber Manager
 
 Sistema de gerenciamento para barbearias desenvolvido com **Java** e **Spring Boot**, criado com o objetivo de aplicar na prática conceitos de desenvolvimento backend e construir um projeto próximo de um cenário real.
 
@@ -9,7 +9,7 @@ O sistema busca facilitar o gerenciamento de clientes, barbeiros, serviços e ag
 
 ## 📖 Sobre o projeto
 
-O Barber System é um projeto pessoal desenvolvido para consolidar conhecimentos em desenvolvimento backend com o ecossistema Spring.
+O Barber Manager é um projeto pessoal desenvolvido para consolidar conhecimentos em desenvolvimento backend com o ecossistema Spring.
 
 Durante o desenvolvimento, o foco tem sido aplicar boas práticas de arquitetura, segurança, persistência de dados e organização do código, simulando um sistema que poderia ser utilizado por uma barbearia.
 
