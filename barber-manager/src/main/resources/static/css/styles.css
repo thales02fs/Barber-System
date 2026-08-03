@@ -1,0 +1,52 @@
+/*
+=============================================
+======== IMPORT GOOGLE FONT (INTER) =========
+=============================================
+*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/*
+=============================================
+================== RESET ====================
+=============================================
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+=============================================
+=============== VARIABLES ===================
+=============================================
+*/
+:root {
+    /* Colors */
+    --color-white: #FFFFFF;
+    --color-black: #161616;
+    --color-green: #00C44E;
+    --color-hover-green: #00E75C;/* Hover color */
+
+    /* Typography */
+    --font: "Inter", Arial, sans-serif;
+
+    /* Borders */
+    --border-radius: 5px;
+
+    /* Transition */
+    --transition: 0.3s ease;
+}
+
+/*
+=============================================
+=============== BODY ========================
+=============================================
+*/
+body {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    font-family: var(--font);
+    width: 100%;
+    min-height: 100vh;
+}
