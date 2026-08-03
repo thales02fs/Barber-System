@@ -125,7 +125,7 @@ O desenvolvimento deste projeto é contínuo. Novas funcionalidades serão imple
 
 ## 👨‍💻 Autor
 
-**Thales Freitas**
+**Thales de Freitas Santos**
 
 Estudante de Ciência da Computação apaixonado por desenvolvimento backend utilizando Java e Spring Boot.
 
