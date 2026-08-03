@@ -1,4 +1,4 @@
-💈 Barber System\n
+💈 Barber System
 Sistema de gerenciamento para barbearias desenvolvido com Java e Spring Boot, criado com o objetivo de aplicar na prática conceitos de desenvolvimento backend e construir um projeto próximo de um cenário real.
 
 O sistema busca facilitar o gerenciamento de clientes, barbeiros, serviços e agendamentos, oferecendo uma base sólida para futuras funcionalidades.
